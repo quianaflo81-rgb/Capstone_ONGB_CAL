@@ -1,0 +1,15 @@
+# Data files
+*.csv
+
+# System files
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Jupyter Notebook
+.ipynb_checkpoints

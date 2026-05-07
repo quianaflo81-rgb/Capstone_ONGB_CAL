@@ -1,0 +1,38 @@
+RECOMMENDED FEATURES FOR ATTENDANCE PREDICTION MODEL
+============================================================
+
+TIER 1: MUST-HAVE FEATURES
+------------------------------------------------------------
+  prior_mean_att_rate
+  prev_att_rate
+  School_Homeless_Rate_2223
+  SED_Binary_2223
+  prior_chronic_count
+
+TIER 2: HIGH-VALUE FEATURES
+------------------------------------------------------------
+  school_mean_att
+  school_chronic_rate
+  poverty_rate_pct_2223
+  dist_km_2223
+  CurrWeightedTotGPA_2223
+  prior_years_enrolled
+
+TIER 3: CONTEXTUAL FEATURES
+------------------------------------------------------------
+  Grade_2223
+  Age_2223
+  Eth_2223
+  Gen
+  SpEd_2223
+  unemployment_rate_pct_2223
+  high_school_plus_rate_pct_2223
+
+DO NOT USE
+------------------------------------------------------------
+  ANON_ID (identifier)
+  Birthdate (use Age instead)
+  DaysAbs_YYYY (data leakage)
+  ChronicAbs_2324 (if predicting 2324 attendance)
+  home_lat/lon (use dist_km)
+  school_lat/lon (use SiteName)

@@ -13,3 +13,8 @@ __pycache__/
 
 # Jupyter Notebook
 .ipynb_checkpoints
+
+# Ignore data files
+/data
+
+
